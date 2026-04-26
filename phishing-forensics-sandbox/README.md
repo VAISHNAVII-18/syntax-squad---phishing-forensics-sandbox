@@ -15,6 +15,7 @@ A full-stack phishing analysis demo with:
 ### 1) Start backend
 
 ```bash
+cd phishing-forensics-sandbox
 cd backend
 npm install
 npm run dev
