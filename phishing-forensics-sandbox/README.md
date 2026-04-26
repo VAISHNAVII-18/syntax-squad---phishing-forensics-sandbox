@@ -26,6 +26,7 @@ API runs at `http://localhost:6000`
 ### 2) Start frontend
 
 ```bash
+cd phishing-forensics-sandbox
 cd frontend
 npm install
 npm run dev
